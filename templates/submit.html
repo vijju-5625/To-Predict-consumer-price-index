@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Prediction Input</title>
+  <style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; background: #f7f9fa; }
+    .form-container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px #ccc;
+    }
+    h2 { text-align: center; color: #22224b; margin-bottom: 20px; }
+    label { display: block; margin: 12px 0 6px; font-weight: 600; }
+    input[type="text"] {
+      width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 6px;
+      font-size: 15px; background: #fafbff;
+    }
+    button {
+      margin-top: 20px; width: 100%; padding: 12px; background: #405cff;
+      border: none; color: white; font-size: 16px; border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover { background: #223bc4; }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Enter values for prediction</h2>
+    <form method="POST" action="/predict">
+      <label for="sector">Sector:</label>
+      <input id="sector" name="sector" type="text" value="0" required />
+      <label for="year">Year:</label>
+      <input id="year" name="year" type="text" value="2013" required />
+      <!-- Repeat for all other features -->
+      <label for="month">Month:</label>
+      <input id="month" name="month" type="text" value="0" required />
+      <label for="cereals">Cereals and products:</label>
+      <input id="cereals" name="cereals" type="text" value="5" required />
+      <label for="meat">Meat and fish:</label>
+      <input id="meat" name="meat" type="text" value="8" required />
+      <label for="egg">Egg:</label>
+      <input id="egg" name="egg" type="text" value="78" required />
+      <label for="milk">Milk and products:</label>
+      <input id="milk" name="milk" type="text" value="89" required />
+      <label for="oils">Oils and fats:</label>
+      <input id="oils" name="oils" type="text" value="4" required />
+      <label for="fruits">Fruits:</label>
+      <input id="fruits" name="fruits" type="text" value="4" required />
+      <label for="vegetables">Vegetables:</label>
+      <input id="vegetables" name="vegetables" type="text" value="34" required />
+      <label for="pulses">Pulses and products:</label>
+      <input id="pulses" name="pulses" type="text" value="5" required />
+      <label for="sugar">Sugar and Confectionery:</label>
+      <input id="sugar" name="sugar" type="text" value="6" required />
+      <label for="spices">Spices:</label>
+      <input id="spices" name="spices" type="text" value="67" required />
+      <label for="beverages">Non-alcoholic beverages:</label>
+      <input id="beverages" name="beverages" type="text" value="4" required />
+      <label for="meals">Prepared meals, snacks, sweets etc.:</label>
+      <input id="meals" name="meals" type="text" value="3" required />
+      <label for="food_beverage">Food and beverages:</label>
+      <input id="food_beverage" name="food_beverage" type="text" value="7" required />
+      <label for="pan_tobacco">Pan, tobacco and intoxicants:</label>
+      <input id="pan_tobacco" name="pan_tobacco" type="text" value="2" required />
+      <label for="clothing">Clothing:</label>
+      <input id="clothing" name="clothing" type="text" value="6" required />
+      <label for="footwear">Footwear:</label>
+      <input id="footwear" name="footwear" type="text" value="7" required />
+      <label for="clothing_footwear">Clothing and footwear:</label>
+      <input id="clothing_footwear" name="clothing_footwear" type="text" value="7" required />
+      <label for="housing">Housing:</label>
+      <input id="housing" name="housing" type="text" value="3" required />
+      <label for="fuel">Fuel and light:</label>
+      <input id="fuel" name="fuel" type="text" value="5" required />
+      <label for="household">Household goods and services:</label>
+      <input id="household" name="household" type="text" value="7" required />
+      <label for="health">Health:</label>
+      <input id="health" name="health" type="text" value="35" required />
+      <label for="transport">Transport and communication:</label>
+      <input id="transport" name="transport" type="text" value="8" required />
+      <label for="recreation">Recreation and amusement:</label>
+      <input id="recreation" name="recreation" type="text" value="4" required />
+      <label for="education">Education:</label>
+      <input id="education" name="education" type="text" value="3" required />
+      <label for="personal_care">Personal care and effects:</label>
+      <input id="personal_care" name="personal_care" type="text" value="6" required />
+      <label for="miscellaneous">Miscellaneous:</label>
+      <input id="miscellaneous" name="miscellaneous" type="text" value="3" required />
+      <button type="submit">Predict</button>
+    </form>
+  </div>
+</body>
+</html>

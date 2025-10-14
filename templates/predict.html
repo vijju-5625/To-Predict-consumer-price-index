@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Prediction Result</title>
+  <style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; background: #f7f9fa; color: #22224b; }
+    .result-container {
+      max-width: 400px;
+      margin: 50px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px #ccc;
+      text-align: center;
+    }
+    h2 { margin-bottom: 20px; }
+    .prediction {
+      font-size: 22px;
+      font-weight: 600;
+      color: #405cff;
+    }
+    a {
+      display: inline-block;
+      margin-top: 25px;
+      text-decoration: none;
+      color: #405cff;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+    a:hover { color: #223bc4; }
+  </style>
+</head>
+<body>
+  <div class="result-container">
+    <h2>Prediction Result</h2>
+    <p class="prediction">{{ prediction }}</p>
+    <a href="/predict">Make another prediction</a>
+  </div>
+</body>
+</html>
